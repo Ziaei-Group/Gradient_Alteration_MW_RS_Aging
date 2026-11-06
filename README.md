@@ -79,8 +79,6 @@ The retained pipeline analyzes three metric components (`g_temp = 3`).
 - Younger participants are under 30; older participants are over 60.
 - Income and BMI are mean-imputed. Other missing data use complete cases in
   partial correlations. Confirm the original `9999` outcome code in your data.
-- The former top-10% helper actually used the largest **20%** of lower-triangle
-  values. The 20% calculation is retained and explicitly named.
 - Infinite Fisher-z values, including perfect off-diagonal correlations, are
   replaced with zero as in the original. Review this choice for new datasets.
 - Group-average plots reverse components 1 and 3. Network-mean exports retain
