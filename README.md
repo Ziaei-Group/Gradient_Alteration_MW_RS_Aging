@@ -4,7 +4,6 @@ MATLAB analysis of functional-connectivity gradients, gradient metrics, and
 associations with age, cognition, participation coefficients, and segregation.
 
 `connectivity_gradients.m` is the canonical, reviewable source.
-`connectivity_gradients_live.mlx` contains the same analysis without saved outputs.
 The `functions/` directory contains the custom helpers used by the script.
 
 ## Requirements
